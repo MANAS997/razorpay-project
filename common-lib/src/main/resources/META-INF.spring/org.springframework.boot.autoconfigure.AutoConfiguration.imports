@@ -1,0 +1,5 @@
+com.example.common_lib.web.SharedWebFilterAutoConfiguration
+com.example.common_lib.util.SharedSecurityAutoConfiguration
+com.example.common_lib.idempotency.SharedResilienceAutoConfiguration
+com.example.common_lib.exceptions.SharedExceptionAutoConfiguration
+com.example.common_lib.config.SharedKafkaAutoConfiguration

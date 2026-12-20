@@ -1,0 +1,19 @@
+package com.example.merchant_service.service;
+
+import com.example.merchant_service.dto.request.UpdateWebhookConfigRequest;
+import com.example.merchant_service.dto.response.WebhookConfigResponse;
+
+import java.util.List;
+import java.util.UUID;
+
+public interface WebhookConfigService {
+    WebhookConfigResponse create(UUID merchantId, UpdateWebhookConfigRequest request);
+
+    List<WebhookConfigResponse> list(UUID merchantId);
+
+    WebhookConfigResponse getById(UUID merchantId, UUID id);
+
+    WebhookConfigResponse update(UUID merchantId, UUID id,  UpdateWebhookConfigRequest request);
+
+    void delete(UUID merchantId, UUID id);
+}
