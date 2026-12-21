@@ -3,8 +3,8 @@ spring:
     name: config-service
   cloud:
     config.server.git:
-      uri: https://github.com/Anuj-Kumar-Sharma/distributed-razrorpay-config
-      username: anuj-kumar-sharma
-      password: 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
+      uri: https://github.com/MANAS997/razorpay-config.git
+      username: MANAS997
+      password: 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
       default-label: master
 server.port: 8888

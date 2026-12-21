@@ -1,0 +1,4 @@
+in production we add prometheus,kafka etc. in separate services but here in dev we are using it through docker compose fie
+
+1.create observability dir --> 2.create docker-compose in it -->3.create yml for prometheus-->4. create directory provisioning and sub dir 1.dashboard(to store the data etc. in grafana) 2.datasource(to configure from where the grafana will fetch the data)
+5.in application.yml in config server update management endpoint for actuator and zipkin

@@ -1,0 +1,24 @@
+filters come before dispatch servlet
+filters get connected with filterchain.dofilter()
+we always pass headers before the filter chain
+To modify the response or add headers during response, we need to create the response wrapper in which we can override things for this we use "contentCacheResponseWrapper"
+then inside the filter chain pass the wrapped response:
+   ContentCachingResponseWrapper wrapper = new ContentCachingResponseWrapper(httpServletResponse)
+   filterChain.doFilter(servletRequest , wrapper)
+then modify this wrapper in next line
+but changing the response body using filter is not a good practice
+
+**filters are the concept of java , while interceptors are the concept of springmvc
+filters are placed before dispatch servlet while interceptors are placed after dispatch servlet and before controllers
+
+interceptors are like specific filters that can be used to provide filter for specific controllers/methods
+
+we use: HandlerInterceptor: this class has methods:1.prehandle 2. posthandle 3.aftercompletion
+
+
+create and interceptor class and register it in webConfig using WebMvcConfigurer Class
+as we do filter registration, we do interceptor registration in webConfig class. using addInterceptors method
+*add interceptor is provided by webMvcConfigurer class
+
+**VVIP---> filters are generic for whole application, we do register filters in cross service while , for handlers are method specific we do add them in each application in config class
+
